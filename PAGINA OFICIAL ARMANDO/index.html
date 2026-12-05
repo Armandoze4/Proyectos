@@ -2,12 +2,11 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-  <meta name="description" content="Llevamos tu negocio al mundo digital con landing pages y catálogos que te traen clientes.
-    Visítanos y pide tu cotización por WhatsApp.">
 <meta name="google-site-verification" content="Xw1Ur0iDucuhzIzA2znjOPVOzNDrqeKBGDlSNgnIAxs" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>alisto · Páginas web, catálogos digitales y menús QR para tu negocio</title>
-<meta name="description" content="Landing pages, catálogos digitales y menús QR para tu negocio. Diseño profesional, entrega rápida y precios claros. Cotiza por WhatsApp.">
+<meta name="description" content="Llevamos tu negocio al mundo digital con landing pages y catálogos que te traen clientes.
+    Visítanos y pide tu cotización por WhatsApp.">
 <meta property="og:title" content="alisto · Servicios digitales">
 <meta property="og:description" content="Tu negocio online, listo en días. Cotiza por WhatsApp.">
 <meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
@@ -24,9 +23,6 @@
     t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
   document.documentElement.setAttribute('data-theme', t);
-  if(!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)){
-    document.documentElement.classList.add('js-motion');
-  }
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -436,15 +432,15 @@ ul.ck svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green-ink)
 /* ===== 9. Proceso ===== */
 .steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;list-style:none;padding:0;text-align:left}
 .steps::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--border-2)}
-.steps::after{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:var(--blue);transform:scaleX(var(--p,.25));transform-origin:left center;transition:transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none}
-.step{border-top:2px solid var(--border-2);padding:22px 0 0;transition:transform .35s ease,border-color .35s ease;transform-origin:center top}
+.steps::after{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:var(--blue);transform:scaleX(var(--p,0));transform-origin:left center;transition:transform .5s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.step{border-top:2px solid var(--border-2);padding:22px 0 0;transition:border-color .35s ease}
 .step b{display:block;font-family:Sora,sans-serif;font-size:52px;line-height:1;color:var(--step-num);letter-spacing:-.04em;transition:color .35s ease}
 .step h3{font-size:20px;margin:12px 0 8px}
 .step p{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:14px}
 .step .tag{transition:background-color .35s ease,color .35s ease}
-.step.active{border-color:var(--blue);transform:scale(1.03)}
-.step.active b{color:var(--blue)}
-.step.active .tag{background:var(--blue-s);color:var(--blue-ink)}
+.step.is-complete{border-color:var(--blue)}
+.step.is-complete b{color:var(--blue-ink)}
+.step.is-complete .tag{background:var(--blue-s);color:var(--blue-ink)}
 
 /* ===== 10. Editable ===== */
 .edit{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}
@@ -585,10 +581,8 @@ footer .cols a:hover{color:var(--dark-text)}
 .fab.is-hidden{opacity:0;transform:translateY(10px);pointer-events:none}
 
 /* ===== 17. Movimiento y utilidades ===== */
-.js-motion .rv{opacity:0;transform:translateY(24px)}
 /* Barra de progreso de lectura */
 .scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:110;pointer-events:none;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--green),var(--blue),var(--amber));box-shadow:0 0 12px rgba(47,91,255,.35)}
-html.theme-transition *,html.theme-transition *::before,html.theme-transition *::after{transition:color .3s ease,background-color .3s ease,border-color .3s ease!important}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .site-header{background:var(--bg)}
   .nav-link,.icon-btn{background:var(--surface-2)}
@@ -597,7 +591,6 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-  .js-motion .rv,.rv{opacity:1!important;transform:none!important}
   .phone{animation:none}
   .vis-main,.chip.r,.chip.w,body::before{animation:none}
   .faq-panel{transition:none}
@@ -811,7 +804,7 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
   .detail h3{font-size:25px}
   .steps{grid-template-columns:1fr;gap:28px;padding-left:0}
   .steps::before{top:0;bottom:0;left:0;width:2px;height:auto;right:auto}
-  .steps::after{top:0;left:0;width:2px;height:100%;transform:scaleY(var(--p,.25));transform-origin:top center}
+  .steps::after{top:0;left:0;width:2px;height:100%;transform:scaleY(var(--p,0));transform-origin:top center}
   .step{border-top:0;border-left:2px solid var(--border-2);padding:0 0 0 22px;transform-origin:left center}
   .step b{font-size:44px}
   .edit{gap:40px}
@@ -851,6 +844,7 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
   .phone .mk-item span{font-size:7px}
 }
 </style>
+<link rel="stylesheet" href="ui/interactions.css">
 </head>
 
 <body>
@@ -1039,10 +1033,10 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
     <h2 id="proceso-title">De tu idea a tu página, sin complicarte</h2>
     <p class="sub">Un proceso simple de 4 pasos. Siempre sabes qué sigue.</p>
     <ol class="steps" id="steps">
-      <li class="step rv" data-step="0"><b aria-hidden="true">01</b><h3>Conversamos</h3><p>Me cuentas tu negocio por WhatsApp y recibes una cotización gratis.</p><span class="tag">Día 1</span></li>
-      <li class="step rv" data-step="1" style="--i:1"><b aria-hidden="true">02</b><h3>Diseño y borrador</h3><p>Armo un primer borrador con tus colores, fotos y productos.</p><span class="tag">Días 2–4</span></li>
-      <li class="step rv" data-step="2" style="--i:2"><b aria-hidden="true">03</b><h3>Ajustes contigo</h3><p>Revisamos juntos y corrijo hasta que te guste.</p><span class="tag">Días 4–6</span></li>
-      <li class="step rv" data-step="3" style="--i:3"><b aria-hidden="true">04</b><h3>Entrega y guía</h3><p>Publico tu sitio y te enseño a editarlo tú mismo.</p><span class="tag">Día 7</span></li>
+      <li class="step rv"><b aria-hidden="true">01</b><h3>Conversamos</h3><p>Me cuentas tu negocio por WhatsApp y recibes una cotización gratis.</p><span class="tag">Día 1</span></li>
+      <li class="step rv" style="--i:1"><b aria-hidden="true">02</b><h3>Diseño y borrador</h3><p>Armo un primer borrador con tus colores, fotos y productos.</p><span class="tag">Días 2–4</span></li>
+      <li class="step rv" style="--i:2"><b aria-hidden="true">03</b><h3>Ajustes contigo</h3><p>Revisamos juntos y corrijo hasta que te guste.</p><span class="tag">Días 4–6</span></li>
+      <li class="step rv" style="--i:3"><b aria-hidden="true">04</b><h3>Entrega y guía</h3><p>Publico tu sitio y te enseño a editarlo tú mismo.</p><span class="tag">Día 7</span></li>
     </ol>
   </div>
 </section>
@@ -1209,12 +1203,12 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
       <form id="form" novalidate>
         <div class="field">
           <label for="f-name">Tu nombre</label>
-          <input id="f-name" name="nombre" type="text" autocomplete="name" placeholder="Ej. Carlos" aria-describedby="err-name" aria-invalid="false">
+          <input id="f-name" required name="nombre" type="text" autocomplete="name" placeholder="Ej. Carlos" aria-describedby="err-name" aria-invalid="false">
           <p class="err" id="err-name" role="alert"></p>
         </div>
         <div class="field">
           <label for="f-type">Tipo de negocio</label>
-          <select id="f-type" name="tipo" aria-describedby="err-type" aria-invalid="false">
+          <select id="f-type" required name="tipo" aria-describedby="err-type" aria-invalid="false">
             <option value="" disabled selected>Selecciona tu tipo de negocio</option>
             <optgroup label="Comida y bebida">
               <option>Restaurante</option>
@@ -1255,7 +1249,7 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
         </div>
         <div class="field">
           <label for="f-servicio">Servicio que te interesa</label>
-          <select id="f-servicio" name="servicio" aria-describedby="err-servicio" aria-invalid="false">
+          <select id="f-servicio" required name="servicio" aria-describedby="err-servicio" aria-invalid="false">
             <option value="" disabled selected>Selecciona un servicio</option>
             <option value="Landing básica · S/ 190">Landing básica · S/ 190</option>
             <option value="Landing elaborada · S/ 350">Landing elaborada · S/ 350</option>
@@ -1277,13 +1271,18 @@ html.theme-transition *,html.theme-transition *::before,html.theme-transition *:
         </div>
         <div class="field" style="display:flex; flex-direction:column; gap:4px;">
           <div style="display:flex; align-items:center; gap:8px;">
-            <input id="f-terms" name="terminos" type="checkbox" style="width:auto;">
+            <input id="f-terms" required aria-describedby="err-terms" name="terminos" type="checkbox" style="width:auto;">
             <label for="f-terms" style="margin:0; font-size:13px; font-weight:700; color:var(--muted); letter-spacing:.01em;">Acepto los términos y condiciones</label>
           </div>
           <p class="err" id="err-terms" role="alert"></p>
         </div>
-        <button class="btn btn-wa" type="submit">Enviar por WhatsApp <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+        <button class="btn btn-wa" id="quote-submit" type="submit">Enviar por WhatsApp <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+        <div id="quote-submit-mount"></div>
         <small>Se abre WhatsApp con tu mensaje listo.</small>
+        <p id="form-ready" hidden>
+          <span id="form-status" role="status"></span>
+          <a id="form-retry" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        </p>
       </form>
     </div>
   </div>
@@ -1352,7 +1351,7 @@ const SOCIAL = {ig:"https://instagram.com/", tt:"https://tiktok.com/"};
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 /* Iconos de respaldo: si el CDN de Lucide falla, la página sigue completa. */
 const ICONS = {
@@ -1439,11 +1438,21 @@ function applyTheme(theme, persist){
   }
 }
 applyTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+let hasThemeChoice = false;
+try { hasThemeChoice = ['light', 'dark'].includes(localStorage.getItem('alisto-theme')); } catch (e) {}
+systemTheme.addEventListener('change', event => {
+  if (!hasThemeChoice) applyTheme(event.matches ? 'dark' : 'light', false);
+});
+window.addEventListener('storage', event => {
+  if (event.key !== 'alisto-theme' && event.key !== null) return;
+  hasThemeChoice = ['light', 'dark'].includes(event.newValue);
+  applyTheme(hasThemeChoice ? event.newValue : (systemTheme.matches ? 'dark' : 'light'), false);
+});
 themeBtn.addEventListener('click', () => {
-  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-  document.documentElement.classList.add('theme-transition');
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  hasThemeChoice = true;
   applyTheme(next, true);
-  setTimeout(() => document.documentElement.classList.remove('theme-transition'), 350);
 });
 
 /* Header y menú móvil */
@@ -1453,12 +1462,15 @@ const burger = $('#burger');
 const menu = $('#links');
 function setMenu(open, returnFocus){
   menu.classList.toggle('open', open);
+  menu.inert = !desktopQuery.matches && !open;
   burger.setAttribute('aria-expanded', open ? 'true' : 'false');
   burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
   if (open) {
     const first = menu.querySelector('a');
-    // Espera a que termine el paso a visible para poder enfocar el primer enlace
-    if (first) setTimeout(() => { if (menu.classList.contains('open')) first.focus(); }, 60);
+    // Espera al siguiente fotograma para que el menú reciba el foco.
+    requestAnimationFrame(() => {
+      if (menu.classList.contains('open')) first?.focus({ preventScroll: true });
+    });
   } else if (returnFocus) {
     burger.focus();
   }
@@ -1472,7 +1484,8 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false, true);
 });
 const desktopQuery = window.matchMedia('(min-width: 721px)');
-if (desktopQuery.addEventListener) desktopQuery.addEventListener('change', e => { if (e.matches) setMenu(false, false); });
+desktopQuery.addEventListener('change', () => setMenu(false, false));
+setMenu(false, false);
 
 /* WhatsApp flotante */
 const fab = $('#fab');
@@ -1567,7 +1580,7 @@ const projectPanel = $('#project-panel');
 let projectIndex = 0;
 
 function crossfade(el){
-  if (reduceMotion || !el) return;
+  if (motionPreference.matches || !el) return;
   if (window.__motionAnimate) {
     window.__motionAnimate(el, { opacity: [0, 1] }, { duration: .3 });
   } else if (el.animate) {
@@ -1680,55 +1693,48 @@ $$('.seg button').forEach(btn => {
   });
 });
 
-/* Proceso: secuencia automática de 4 pasos */
+/* Proceso: el avance responde a la posición del scroll */
 const stepsEl = $('#steps');
 const steps = $$('.step', stepsEl);
-let stepIndex = 0;
-let stepPaused = false;
-let stepVisible = false;
-let stepManual = false;
-let stepTimer = null;
-function setStep(i){
-  stepIndex = i;
-  steps.forEach((step, j) => {
-    const on = j === i;
-    step.classList.toggle('active', on);
-    if (on) step.setAttribute('aria-current', 'step');
-    else step.removeAttribute('aria-current');
-  });
-  stepsEl.style.setProperty('--p', String((i + 1) / steps.length));
-}
-function startSteps(){
-  if (stepTimer || reduceMotion || stepManual) return;
-  stepTimer = setInterval(() => {
-    if (!stepPaused && stepVisible) setStep((stepIndex + 1) % steps.length);
-  }, 2500);
-}
-function stopSteps(){
-  if (stepTimer) { clearInterval(stepTimer); stepTimer = null; }
-}
-setStep(0);
-const stepsIO = new IntersectionObserver(entries => {
-  stepVisible = entries[0].isIntersecting;
-  if (stepVisible) startSteps(); else stopSteps();
-}, { threshold: .2 });
-stepsIO.observe(stepsEl);
-stepsEl.addEventListener('mouseenter', () => { stepPaused = true; });
-stepsEl.addEventListener('mouseleave', () => { stepPaused = false; });
-stepsEl.addEventListener('focusin', () => { stepPaused = true; });
-stepsEl.addEventListener('focusout', () => { stepPaused = false; });
-stepsEl.addEventListener('touchstart', () => {
-  stepPaused = true;
-  setTimeout(() => { stepPaused = false; }, 4000);
-}, { passive: true });
-steps.forEach((step, i) => {
-  step.addEventListener('click', () => {
-    setStep(i);
-    stepManual = true;
-    stopSteps();
-  });
-});
+const stackedSteps = window.matchMedia('(max-width: 720px)');
+let stepsFrame = 0;
+let completedSteps = -1;
 
+function updateSteps(){
+  stepsFrame = 0;
+  const top = stepsEl.getBoundingClientRect().top;
+  let count;
+  let progress;
+
+  if (stackedSteps.matches) {
+    const readingLine = window.innerHeight * .72 - top;
+    count = steps.filter(step => step.offsetTop <= readingLine).length;
+    const filledHeight = count ? steps[count - 1].offsetTop + steps[count - 1].offsetHeight : 0;
+    progress = filledHeight / (stepsEl.offsetHeight || 1);
+  } else {
+    const firstMark = window.innerHeight * .88;
+    const lastMark = window.innerHeight * .42;
+    const distancePerStep = (firstMark - lastMark) / (steps.length - 1);
+    count = Math.max(0, Math.min(steps.length, Math.floor((firstMark - top) / distancePerStep) + 1));
+    progress = count / steps.length;
+  }
+
+  if (count !== completedSteps) {
+    completedSteps = count;
+    steps.forEach((step, index) => step.classList.toggle('is-complete', index < count));
+  }
+  stepsEl.style.setProperty('--p', String(progress));
+}
+
+function queueStepsUpdate(){
+  if (!stepsFrame) stepsFrame = requestAnimationFrame(updateSteps);
+}
+
+window.addEventListener('scroll', queueStepsUpdate, { passive: true });
+window.addEventListener('resize', queueStepsUpdate);
+window.addEventListener('pageshow', queueStepsUpdate);
+if ('ResizeObserver' in window) new ResizeObserver(queueStepsUpdate).observe(stepsEl);
+updateSteps();
 /* FAQ: acordeón accesible, una abierta a la vez */
 const faqItems = $$('.faq-item');
 function setFaq(item, open){
@@ -1771,6 +1777,17 @@ const fNeed = $('#f-need');
 const fTerms = $('#f-terms');
 const otherField = $('#other-field');
 const otherInner = $('#other-inner');
+const formReady = $('#form-ready');
+const formStatus = $('#form-status');
+const formRetry = $('#form-retry');
+
+function resetFormStatus(){
+  formReady.hidden = true;
+  formStatus.textContent = '';
+  formRetry.removeAttribute('href');
+}
+form.addEventListener('input', resetFormStatus);
+form.addEventListener('change', resetFormStatus);
 function setFieldError(input, message){
   const field = input.closest('.field');
   if (!field) return;
@@ -1790,6 +1807,7 @@ function clearFieldError(input){
 function syncOther(){
   const on = fType.value === 'Otro';
   otherField.dataset.open = on ? 'true' : 'false';
+  fOther.required = on;
   otherField.setAttribute('aria-hidden', on ? 'false' : 'true');
   if (on) otherInner.removeAttribute('inert');
   else {
@@ -1801,7 +1819,7 @@ function syncOther(){
 fType.addEventListener('change', () => { syncOther(); clearFieldError(fType); });
 fName.addEventListener('input', () => clearFieldError(fName));
 fOther.addEventListener('input', () => clearFieldError(fOther));
-fServicio.addEventListener('input', () => clearFieldError(fServicio));
+fServicio.addEventListener('change', () => clearFieldError(fServicio));
 fTerms.addEventListener('change', () => clearFieldError(fTerms));
 syncOther();
 form.addEventListener('submit', e => {
@@ -1837,12 +1855,16 @@ form.addEventListener('submit', e => {
   }
   if (firstInvalid) {
     firstInvalid.focus();
-    firstInvalid.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
+    firstInvalid.scrollIntoView({ block: 'center', behavior: motionPreference.matches ? 'auto' : 'smooth' });
     return;
   }
   const need = fNeed.value.trim() || 'un servicio digital';
   const message = 'Hola, soy ' + name + '. Mi negocio: ' + typeLabel + '. Servicio: ' + servicio + '. Necesito: ' + need + '.';
-  window.open(waLink(message), '_blank', 'noopener');
+  const url = waLink(message);
+  formRetry.href = url;
+  formReady.hidden = false;
+  formStatus.textContent = 'Tu mensaje está listo.';
+  window.open(url, '_blank', 'noopener');
 });
 
 /* Luz que sigue al cursor sobre las tarjetas (solo con mouse) */
@@ -1864,38 +1886,6 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 else paintIcons();
 </script>
 
-<script nomodule>document.documentElement.classList.remove('js-motion');</script>
-<script type="module">
-/* Motion: entrada al hacer scroll y crossfade. Si falla, todo queda visible. */
-const root = document.documentElement;
-const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (reduce) {
-  root.classList.remove('js-motion');
-} else {
-  const fallback = setTimeout(() => {
-    if (!root.classList.contains('motion-ready')) root.classList.remove('js-motion');
-  }, 4000);
-  try {
-    const { animate, inView } = await import('https://cdn.jsdelivr.net/npm/motion@14.9.0/+esm');
-    clearTimeout(fallback);
-    window.__motionAnimate = animate;
-    const items = Array.from(document.querySelectorAll('.rv'));
-    const revealed = new WeakSet();
-    items.forEach(el => {
-      const siblings = el.parentElement ? Array.from(el.parentElement.children).filter(c => c.classList.contains('rv')) : [];
-      const index = Math.max(0, siblings.indexOf(el));
-      inView(el, () => {
-        if (revealed.has(el)) return;
-        revealed.add(el);
-        animate(el, { opacity: [0, 1], transform: ['translateY(24px)', 'translateY(0px)'] }, { duration: .5, delay: index * .08 });
-      }, { amount: .15 });
-    });
-    root.classList.add('motion-ready');
-  } catch (e) {
-    clearTimeout(fallback);
-    root.classList.remove('js-motion');
-  }
-}
-</script>
+<script src="ui/interactions.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,99 @@
+/* Interacciones compartidas de la página de alisto */
+:root { --ui-ease: cubic-bezier(.23,1,.32,1); }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+body { transition: background-color .24s ease, color .24s ease; }
+#quote-submit-mount { display: contents; }
+#quote-submit[hidden] { display: none; }
+
+.btn svg { transition: translate .22s var(--ui-ease); }
+.btn:focus-visible svg, .btn:hover svg { translate: 2px 0; }
+.icon-btn:active, .nav-link:active { scale: .96; }
+:where(.btn, .nav-link, .icon-btn, .faq-btn):focus-visible {
+  outline: 2px solid var(--blue-ink);
+  outline-offset: 4px;
+}
+
+.theme-toggle > span, .burger > span {
+  grid-area: 1 / 1;
+  pointer-events: none;
+}
+.theme-toggle > .ico-moon, .theme-toggle > .ico-sun,
+.burger > .ico-menu, .burger > .ico-close {
+  display: grid;
+  opacity: 0;
+  transform: rotate(-25deg) scale(.7);
+  transition: opacity .18s ease, transform .28s var(--ui-ease);
+}
+[data-theme="dark"] .theme-toggle .ico-moon,
+.burger[aria-expanded="true"] .ico-menu { display: grid; }
+[data-theme="light"] .theme-toggle .ico-moon,
+[data-theme="dark"] .theme-toggle .ico-sun,
+.burger[aria-expanded="false"] .ico-menu,
+.burger[aria-expanded="true"] .ico-close { opacity: 1; transform: none; }
+
+.card:focus-within, .plan:focus-within, .va:focus-within {
+  border-color: var(--blue-border);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.faq-inner, .other-inner { min-height: 0; }
+.faq-btn[aria-expanded="true"] { color: var(--blue-ink); }
+#form .field:focus-within label { color: var(--blue-ink); }
+#form :is(input, select, textarea):focus-visible {
+  outline: 2px solid var(--blue-ink);
+  outline-offset: 2px;
+}
+#form input[type="checkbox"] { accent-color: var(--blue-btn); }
+#form .err { animation: form-message-in .2s var(--ui-ease) both; }
+#form-ready { margin: 0; font-size: 13px; color: var(--ink); text-align: center; }
+#form-retry { color: var(--blue-ink); text-decoration: underline; text-underline-offset: 3px; }
+@keyframes form-message-in {
+  from { opacity: 0; translate: 0 -3px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+.step b {
+  display: flex;
+  align-items: center;
+  gap: .3em;
+}
+.step b::after {
+  content: "";
+  width: .15em;
+  height: .27em;
+  border: solid var(--blue-ink);
+  border-width: 0 3px 3px 0;
+  opacity: 0;
+  transform: translateY(3px) rotate(45deg);
+  transition: opacity .2s ease, transform .22s var(--ui-ease);
+}
+.step.is-complete b::after {
+  opacity: 1;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 720px) {
+  [data-theme="light"] { --mobile-menu-bg: rgb(252 250 245 / 98%); }
+  [data-theme="dark"] { --mobile-menu-bg: rgb(20 20 19 / 98%); }
+  .links {
+    background: var(--mobile-menu-bg, var(--bg));
+    -webkit-backdrop-filter: blur(30px) saturate(115%);
+    backdrop-filter: blur(30px) saturate(115%);
+    transform-origin: top center;
+    transform: translateY(-6px) scale(.98);
+    transition: opacity .18s ease, transform .28s var(--ui-ease), visibility .28s;
+  }
+  .links.open { transition-duration: .18s, .28s, 0s; }
+  #form :is(input, select, textarea) { font-size: 16px; }
+}
+
+@media (hover: none), (pointer: coarse) {
+  :is(.card, .plan, .va):hover { transform: none; }
+  :is(.card, .plan, .va):hover::after { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn:focus-visible svg, .btn:hover svg { translate: none; }
+  .btn:active, .icon-btn:active, .nav-link:active { scale: 1; }
+}
