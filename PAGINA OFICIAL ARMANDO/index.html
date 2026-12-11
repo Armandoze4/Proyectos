@@ -500,7 +500,7 @@ ul.ck svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green-ink)
 .va:hover::after{opacity:1}
 .va i{width:44px;height:44px;display:grid;place-items:center;background:var(--green-s);color:var(--green-ink);border-radius:13px;flex:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
 .va svg{width:20px;height:20px}
-.va h4{font-size:16px;margin:0 0 6px;color:var(--ink-2)}
+.va h4, #herramientas .va h3{font-size:16px;margin:0 0 6px;color:var(--ink-2)}
 .va p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
 .va:nth-child(1),.va:nth-child(4){background-image:linear-gradient(155deg,var(--green-s) 0%,var(--card-bg) 62%)}
 .va:nth-child(2),.va:nth-child(5){background-image:linear-gradient(155deg,var(--blue-s) 0%,var(--card-bg) 62%)}
@@ -508,7 +508,7 @@ ul.ck svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green-ink)
 .va:nth-child(2) i,.va:nth-child(5) i{background:var(--blue-s);color:var(--blue-ink)}
 .va:nth-child(3) i,.va:nth-child(6) i{background:var(--amber-s);color:var(--amber-ink)}
 [data-theme="dark"] .va{background:var(--dark-card);border-color:var(--dark-border);background-image:none}
-[data-theme="dark"] .va h4{color:var(--dark-text)}
+[data-theme="dark"] .va h4, [data-theme="dark"] #herramientas .va h3{color:var(--dark-text)}
 [data-theme="dark"] .va p{color:var(--dark-muted-2)}
 .note{margin-top:16px;color:var(--muted-2);font-size:14px}
 [data-theme="dark"] .note{color:var(--dark-muted-2)}
@@ -1145,12 +1145,39 @@ footer .cols a:hover{color:var(--dark-text)}
   </div>
 </section>
 
-<div class="wrap center">
-  <a class="btn btn-blue" href="https://alisto-recursos.pages.dev/">
-    Ver herramientas de Alisto
-    <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-  </a>
-</div>
+<section id="herramientas" class="has-bg-overflow bg-radial grain" aria-labelledby="herramientas-title">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow">Recursos de Alisto</p>
+      <h2 id="herramientas-title">Herramientas para tu negocio</h2>
+      <p class="sub">Calcula tus precios y ahorra tiempo al preparar tu catálogo, responder consultas y planificar tus publicaciones.</p>
+    </div>
+
+    <div class="vantajas">
+      <article class="va">
+        <i data-lucide="calculator" aria-hidden="true"></i>
+        <h3>Calculadora de ganancias</h3>
+        <p>Compara costos, descuentos y comisiones para saber cuánto ganas y qué precio necesitas para alcanzar tu margen objetivo.</p>
+      </article>
+      <article class="va">
+        <i data-lucide="file-text" aria-hidden="true"></i>
+        <h3>Prompts para tu catálogo</h3>
+        <p>Redacta fichas de producto con descripciones claras y características fáciles de revisar.</p>
+      </article>
+      <article class="va">
+        <i data-lucide="message-circle" aria-hidden="true"></i>
+        <h3>Prompts para WhatsApp y redes</h3>
+        <p>Prepara respuestas a consultas de clientes y organiza una semana de publicaciones.</p>
+      </article>
+    </div>
+
+    <div class="center" style="margin-top:28px">
+      <a class="btn btn-blue" href="https://alisto-recursos.pages.dev/">
+        Explorar herramientas de Alisto <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
     
 <section id="faq" aria-labelledby="faq-title">
   <div class="wrap faq">
