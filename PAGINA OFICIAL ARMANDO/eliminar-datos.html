@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliminar mis datos · Alisto</title>
+<meta name="description" content="Puedes solicitar la cancelación o supresión de tus datos personales tratados por Alisto.">
+<meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="img/logo/favicon-light.png" id="favicon-light" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="img/logo/favicon-dark.png" id="favicon-dark" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="img/logo/favicon-light.png">
+<script>
+/* Tema antes del primer pintado: evita el parpadeo claro/oscuro. */
+(function(){
+  var t;
+  try{ t = localStorage.getItem('alisto-theme'); }catch(e){}
+  if(t !== 'light' && t !== 'dark'){
+    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/alisto-legal.css">
+</head>
+<body>
+<a class="legal-skip" href="#contenido">Saltar al contenido</a>
+<header class="legal-header"><div class="legal-wrap">
+<a class="legal-brand" href="/" aria-label="Alisto, inicio">
+<img class="legal-logo-light" src="/img/logo/alisto-light.png" width="81" height="26" alt="">
+<img class="legal-logo-dark" src="/img/logo/alisto-dark.png" width="81" height="26" alt="">
+</a><a href="/">Volver al inicio</a>
+</div></header>
+<main class="legal-wrap" id="contenido">
+<h1>Eliminar mis datos</h1><p class="legal-intro">Puedes solicitar la cancelación o supresión de tus datos personales tratados por Alisto.</p>
+<div class="legal-document">
+<section><h2>Solicita la eliminación por correo</h2><ol><li>Escribe a <a href="mailto:Armandonegocionline@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20personales">Armandonegocionline@gmail.com</a> con el asunto <strong>Solicitud de eliminación de datos personales</strong>.</li><li>Indica tu nombre, el correo o número de WhatsApp que usaste para contactar a Alisto y qué datos o conversaciones deseas eliminar.</li><li>Incluye un medio para recibir respuesta. Si necesitamos verificar tu identidad, te indicaremos qué información hace falta. Evita adjuntar documentación de identidad o datos sensibles en el primer mensaje.</li></ol></section>
+<section><h2>Qué ocurre después</h2><p>Alisto revisará tu solicitud conforme a la normativa peruana y te comunicará el resultado. Si existe una obligación legal de conservar determinados datos, te informará qué datos deben conservarse y el motivo.</p></section>
+<section><h2>Datos en WhatsApp y otros servicios</h2><p>La solicitud se refiere a los datos que Alisto trata o controla. Los datos que mantengan WhatsApp u otros proveedores bajo su propia responsabilidad se pueden gestionar también mediante los canales de privacidad de esos servicios. Consulta la <a href="/privacidad">Política de privacidad</a>.</p></section>
+</div>
+</main>
+<footer class="legal-footer"><nav class="legal-wrap" aria-label="Información legal"><a href="/privacidad">Privacidad</a><a href="/terminos">Términos de uso</a><a href="/eliminar-datos" aria-current="page">Eliminar datos</a></nav></footer>
+</body>
+</html>

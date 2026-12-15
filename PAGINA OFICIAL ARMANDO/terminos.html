@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Términos de uso · Alisto</title>
+<meta name="description" content="Condiciones de uso del sitio de Alisto y del proceso de consulta de sus servicios digitales.">
+<meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="img/logo/favicon-light.png" id="favicon-light" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="img/logo/favicon-dark.png" id="favicon-dark" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="img/logo/favicon-light.png">
+<script>
+/* Tema antes del primer pintado: evita el parpadeo claro/oscuro. */
+(function(){
+  var t;
+  try{ t = localStorage.getItem('alisto-theme'); }catch(e){}
+  if(t !== 'light' && t !== 'dark'){
+    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/alisto-legal.css">
+</head>
+<body>
+<a class="legal-skip" href="#contenido">Saltar al contenido</a>
+<header class="legal-header"><div class="legal-wrap">
+<a class="legal-brand" href="/" aria-label="Alisto, inicio">
+<img class="legal-logo-light" src="/img/logo/alisto-light.png" width="81" height="26" alt="">
+<img class="legal-logo-dark" src="/img/logo/alisto-dark.png" width="81" height="26" alt="">
+</a><a href="/">Volver al inicio</a>
+</div></header>
+<main class="legal-wrap" id="contenido">
+<h1>Términos de uso</h1><p class="legal-intro">Condiciones de uso del sitio de Alisto y del proceso de consulta de sus servicios digitales.</p>
+<div class="legal-document">
+<section><h2>Servicios de Alisto</h2><p>Alisto desarrolla páginas web, catálogos digitales y otros servicios digitales. El sitio presenta estos servicios y facilita que solicites información o una cotización.</p></section>
+<section><h2>Cotizaciones y contratación</h2><p>Enviar una consulta o iniciar una conversación por WhatsApp permite solicitar información. Antes de iniciar un servicio, las partes acuerdan el alcance, los entregables, el precio, la forma de pago y los plazos aplicables al proyecto.</p></section>
+<section><h2>Materiales para el proyecto</h2><p>Si compartes contenido para un proyecto, debes tener autorización para usarlo y facilitárselo a Alisto. El uso de los materiales y la titularidad de los entregables se definen según las condiciones que se acuerden para ese servicio y la normativa aplicable.</p></section>
+<section><h2>Uso del sitio y atención automatizada</h2><p>Usa los canales de contacto para consultas legítimas. Las respuestas automatizadas pueden requerir revisión. Confirma las condiciones del proyecto directamente con Alisto antes de contratar.</p></section>
+<section><h2>Datos personales y normativa</h2><p>La <a href="/privacidad">Política de privacidad</a> explica cómo se tratan tus datos. Se aplica la normativa peruana y, cuando corresponda, se mantienen los derechos reconocidos a los consumidores.</p></section>
+</div>
+</main>
+<footer class="legal-footer"><nav class="legal-wrap" aria-label="Información legal"><a href="/privacidad">Privacidad</a><a href="/terminos" aria-current="page">Términos de uso</a><a href="/eliminar-datos">Eliminar datos</a></nav></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Alisto</title>
+<meta name="description" content="Cómo tratamos tus datos cuando visitas Alisto, nos contactas o conversas con nuestra atención automatizada.">
+<meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="img/logo/favicon-light.png" id="favicon-light" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="img/logo/favicon-dark.png" id="favicon-dark" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="img/logo/favicon-light.png">
+<script>
+/* Tema antes del primer pintado: evita el parpadeo claro/oscuro. */
+(function(){
+  var t;
+  try{ t = localStorage.getItem('alisto-theme'); }catch(e){}
+  if(t !== 'light' && t !== 'dark'){
+    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/alisto-legal.css">
+</head>
+<body>
+<a class="legal-skip" href="#contenido">Saltar al contenido</a>
+<header class="legal-header"><div class="legal-wrap">
+<a class="legal-brand" href="/" aria-label="Alisto, inicio">
+<img class="legal-logo-light" src="/img/logo/alisto-light.png" width="81" height="26" alt="">
+<img class="legal-logo-dark" src="/img/logo/alisto-dark.png" width="81" height="26" alt="">
+</a><a href="/">Volver al inicio</a>
+</div></header>
+<main class="legal-wrap" id="contenido">
+<h1>Política de privacidad</h1><p class="legal-intro">Cómo tratamos tus datos cuando visitas Alisto, nos contactas o conversas con nuestra atención automatizada.</p>
+<div class="legal-document">
+<section><h2>Quién trata tus datos</h2><p>Alisto es un emprendimiento personal peruano que desarrolla páginas web, catálogos digitales y otros servicios digitales. Si tienes preguntas sobre tus datos o quieres ejercer tus derechos, escribe a <a href="mailto:Armandonegocionline@gmail.com">Armandonegocionline@gmail.com</a>. Consulta las <a href="/eliminar-datos">instrucciones para enviar una solicitud</a>.</p></section>
+<section><h2>Qué datos tratamos</h2><p>Podemos tratar el nombre, teléfono, correo, nombre del negocio y los datos que compartas al pedir información o una cotización. En WhatsApp podemos tratar el identificador o número asociado a tu cuenta, el contenido de tus conversaciones, archivos que adjuntes y datos de interacción necesarios para gestionar la atención. Comparte únicamente la información necesaria para tu consulta.</p></section>
+<section><h2>Para qué usamos los datos</h2><p>Usamos los datos para responder consultas, preparar cotizaciones, dar seguimiento a solicitudes, coordinar servicios y gestionar la relación comercial. Las comunicaciones promocionales se enviarán cuando exista una base legal aplicable. Puedes oponerte a ese uso o revocar tu consentimiento cuando corresponda.</p></section>
+<section><h2>Atención automatizada y proveedores</h2><ul><li><strong>Meta y WhatsApp.</strong> Gestionan el canal por el que se intercambian mensajes con Alisto.</li><li><strong>n8n.</strong> Coordina el flujo automatizado y el intercambio de información entre los servicios que intervienen en la atención.</li><li><strong>Google Gemini.</strong> Puede procesar el contenido o contexto de la consulta para generar respuestas automatizadas.</li></ul><p>El procesamiento por proveedores puede realizarse fuera del Perú según la infraestructura y la configuración del servicio. Puedes pedir que una persona revise tu consulta por el mismo canal de atención.</p></section>
+<section><h2>Conservación</h2><p>La conservación se determina según la finalidad de la atención, la relación comercial y las obligaciones legales aplicables. Los plazos concretos y los criterios de borrado dependen del sistema y del tipo de dato. Cuando corresponda, puedes solicitar su supresión desde la página de <a href="/eliminar-datos">eliminación de datos</a>.</p></section>
+<section><h2>Tus derechos en el Perú</h2><p>Puedes solicitar información sobre el tratamiento y ejercer tus derechos de acceso, rectificación, cancelación o supresión y oposición, conforme a la Ley N.º 29733, Ley de Protección de Datos Personales, y su Reglamento, aprobado por el Decreto Supremo N.º 016-2024-JUS. También puedes revocar tu consentimiento cuando corresponda y acudir a la Autoridad Nacional de Protección de Datos Personales. Para ejercer estos derechos, sigue las <a href="/eliminar-datos">instrucciones de contacto</a> e indica el derecho que deseas ejercer.</p></section>
+</div>
+</main>
+<footer class="legal-footer"><nav class="legal-wrap" aria-label="Información legal"><a href="/privacidad" aria-current="page">Privacidad</a><a href="/terminos">Términos de uso</a><a href="/eliminar-datos">Eliminar datos</a></nav></footer>
+</body>
+</html>
