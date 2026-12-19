@@ -8,7 +8,7 @@
 <meta name="description" content="Llevamos tu negocio al mundo digital con landing pages y catálogos que te traen clientes.
     Visítanos y pide tu cotización por WhatsApp.">
 <meta property="og:title" content="alisto · Servicios digitales">
-<meta property="og:description" content="Tu negocio online, listo en días. Cotiza por WhatsApp.">
+<meta property="og:description" content="Páginas web y catálogos para recibir más consultas. Cotiza por WhatsApp.">
 <meta name="theme-color" content="#F7F5EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="img/logo/favicon-light.png" id="favicon-light" media="(prefers-color-scheme: light)">
@@ -350,7 +350,7 @@ h1 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;fon
 .stats span{color:var(--dark-muted);font-size:13px;font-weight:500}
 
 /* ===== 7. Servicios ===== */
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;text-align:left}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px;text-align:left}
 .card{position:relative;background:var(--card-bg);background-image:linear-gradient(180deg,var(--card-bg) 0%,var(--surface-2) 190%);border:1px solid var(--border);border-radius:var(--r-card);padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--card-shadow);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,border-color .3s ease}
 .card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),var(--spot),transparent 65%)}
 .card:hover::after{opacity:1}
@@ -382,7 +382,7 @@ ul.ck svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green-ink)
 .dark h2{color:var(--dark-text)}
 .dark .eyebrow{color:var(--amber)}
 .dark .sub{color:var(--dark-muted)}
-.tabs{display:flex;gap:8px;justify-content:center;margin:40px 0 32px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none;flex-wrap:nowrap}
+.tabs{display:flex;gap:8px;justify-content:flex-start;justify-content:safe center;margin:40px 0 32px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none;flex-wrap:nowrap}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;background:transparent;border:1px solid var(--dark-border);color:var(--dark-muted-2);padding:10px 18px;border-radius:999px;font:600 14px 'DM Sans',sans-serif;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
 .tab:hover{border-color:var(--dark-muted);color:var(--dark-text)}
@@ -457,7 +457,7 @@ ul.ck svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green-ink)
 .table .note{background:var(--blue-s);color:var(--blue-ink);padding:13px 22px;font-size:12px;font-weight:700}
 
 /* ===== 11. Precios ===== */
-.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;align-items:stretch;text-align:left}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px;align-items:stretch;text-align:left}
 .plan{position:relative;overflow:hidden;background:var(--card-bg);border:1px solid var(--border);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:18px;box-shadow:var(--card-shadow);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,border-color .3s ease}
 .plan::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease;background:radial-gradient(340px circle at var(--mx,50%) var(--my,0%),var(--spot),transparent 65%)}
 .plan:hover{transform:translateY(-6px);box-shadow:var(--card-shadow-hover);border-color:var(--border-2)}
@@ -529,6 +529,7 @@ ul.ck svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--green-ink)
 .faq-panel[data-open="true"]{grid-template-rows:1fr}
 .faq-inner{overflow:hidden;opacity:0;transition:opacity .2s ease .1s}
 .faq-panel[data-open="true"] .faq-inner{opacity:1}
+.faq-contact{text-decoration:underline;text-underline-offset:3px}
 .faq-inner p{padding:0 48px 22px 0;color:var(--muted);font-size:16px;line-height:1.65;max-width:560px}
 
 /* ===== 14. Contacto ===== */
@@ -900,9 +901,9 @@ footer .cols a:hover{color:var(--dark-text)}
         <a class="btn btn-ghost" data-wa="Hola, quiero solicitar una cotización por WhatsApp." href="#contacto">Solicitar cotización por WhatsApp</a>
       </div>
       <div class="trust">
-        <span><i data-lucide="check" aria-hidden="true"></i>Entrega en 3–7 días</span>
-        <span><i data-lucide="check" aria-hidden="true"></i>Editas tus precios (plan PRO)</span>
-        <span><i data-lucide="check" aria-hidden="true"></i>Dominio y hosting opcionales (cotizados aparte)</span>
+        <span><i data-lucide="check" aria-hidden="true"></i>Plazo confirmado al cotizar</span>
+        <span><i data-lucide="check" aria-hidden="true"></i>Editas los precios de tu catálogo</span>
+        <span><i data-lucide="check" aria-hidden="true"></i>Hosting Cloudflare incluido para proyectos compatibles</span>
       </div>
     </div>
     <div class="visual" aria-hidden="true">
@@ -936,10 +937,10 @@ footer .cols a:hover{color:var(--dark-text)}
 
 <div class="stats">
   <div class="wrap">
-    <div><b>3–7 días</b><span>Entrega promedio</span></div>
-    <div><span>Editable por ti (plan PRO)</span></div>
-    <div><b>&lt; 24 h</b><span>Respuesta por WhatsApp</span></div>
-    <div><b class="a">Desde S/ 190</b><span>Planes de lanzamiento</span></div>
+    <div><b>Pago único</b><span>Por el desarrollo</span></div>
+    <div><span>Catálogos editables</span></div>
+    <div><b>WhatsApp</b><span>Consulta directa</span></div>
+    <div><b class="a">Desde S/ 190</b><span>Paquetes digitales</span></div>
   </div>
 </div>
 
@@ -947,52 +948,49 @@ footer .cols a:hover{color:var(--dark-text)}
   <div class="wrap center">
     <p class="eyebrow">Servicios</p>
     <h2 id="servicios-title">Lo que necesita tu negocio para vender online</h2>
-    <p class="sub">Cuatro soluciones claras, con precio de lanzamiento y entrega rápida.</p>
+    <p class="sub">Elige una página para presentar tu negocio, un catálogo para mostrar productos o una web a medida.</p>
     <div class="cards">
       <article class="card rv" style="--i:0">
         <div class="ico"><i data-lucide="layout-template" aria-hidden="true"></i></div>
         <h3>Landing básica</h3>
-        <p>Tarjeta digital de 3 secciones que presenta tu negocio y te lleva a WhatsApp.</p>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Diseño responsive</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Botón directo a WhatsApp</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Publicación incluida</li>
-        </ul>
-        <div class="foot"><span class="tag">S/ 190</span><a class="btn btn-wa" data-wa="Hola, quiero contratar la Landing básica (S/ 190)." href="#contacto">Contratar <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+        <p>Presenta tu negocio y convierte visitas en consultas por WhatsApp.</p>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Una página de 3 secciones</li><li><i data-lucide="check" aria-hidden="true"></i>Diseño adaptable y botón de WhatsApp</li><li><i data-lucide="check" aria-hidden="true"></i>Sin catálogo ni panel de edición</li></ul>
+        <div class="foot"><span class="tag">S/ 190</span><a class="btn btn-wa" data-wa="Hola, quiero cotizar Landing básica (S/ 190)." href="#contacto">Cotizar</a></div>
       </article>
       <article class="card featured rv" style="--i:1">
-        <span class="card-badge">Recomendada</span>
-        <div class="ico"><i data-lucide="layout-template" aria-hidden="true"></i></div>
-        <h3>Landing elaborada</h3>
-        <p>Diseño premium de hasta 6 secciones, con animaciones suaves y galería para destacar tu negocio.</p>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Hasta 6 secciones</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Animaciones suaves</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Guía de edición PDF</li>
-        </ul>
-        <div class="foot"><span class="tag am">S/ 350</span><a class="btn btn-wa" data-wa="Hola, quiero contratar la Landing elaborada (S/ 350)." href="#contacto">Contratar <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+        <span class="card-badge">Recomendada</span><div class="ico"><i data-lucide="layout-template" aria-hidden="true"></i></div>
+        <h3>Landing premium</h3>
+        <p>Destaca tu oferta con más espacio para explicar y mostrar tu trabajo.</p>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Una página de hasta 6 secciones</li><li><i data-lucide="check" aria-hidden="true"></i>Galería, animaciones y guía de edición PDF</li><li><i data-lucide="check" aria-hidden="true"></i>Sin carrito ni catálogo autogestionable</li></ul>
+        <div class="foot"><span class="tag">S/ 350</span><a class="btn btn-wa" data-wa="Hola, quiero cotizar Landing premium (S/ 350)." href="#contacto">Cotizar</a></div>
       </article>
       <article class="card rv" style="--i:2">
         <div class="ico"><i data-lucide="shopping-bag" aria-hidden="true"></i></div>
-        <h3>Menú QR PRO / Catálogo digital</h3>
-        <p>Hasta 30 productos con fotos, precios, categorías, buscador y carrito que envía el pedido a tu WhatsApp.</p>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 productos</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Carrito con pedido a WhatsApp</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Panel autogestionable en Google Sheets</li>
-        </ul>
-        <div class="foot"><span class="tag">S/ 290</span><a class="btn btn-wa" data-wa="Hola, quiero contratar el Menú QR PRO / Catálogo digital (S/ 290)." href="#contacto">Contratar <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+        <h3>Catálogo digital PRO</h3>
+        <p>Muestra tus productos y recibe pedidos ordenados por WhatsApp.</p>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 productos con fotos, categorías y buscador</li><li><i data-lucide="check" aria-hidden="true"></i>Precios y productos editables en Google Sheets</li><li><i data-lucide="check" aria-hidden="true"></i>Carrito para WhatsApp, sin pagos en línea</li></ul>
+        <div class="foot"><span class="tag">S/ 290</span><a class="btn btn-wa" data-wa="Hola, quiero cotizar Catálogo digital PRO (S/ 290)." href="#contacto">Cotizar</a></div>
       </article>
       <article class="card rv" style="--i:3">
+        <div class="ico"><i data-lucide="shopping-bag" aria-hidden="true"></i></div>
+        <h3>Catálogo digital completo</h3>
+        <p>Ayuda al cliente a elegir variantes y armar su pedido antes de escribirte.</p>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Incluye las funciones del catálogo PRO</li><li><i data-lucide="check" aria-hidden="true"></i>Fichas con variantes, como tallas o colores, y guía de tallas si aplica</li><li><i data-lucide="check" aria-hidden="true"></i>Carrito con detalle de variantes. Más productos o integraciones se cotizan aparte</li></ul>
+        <div class="foot"><span class="tag">S/ 390</span><a class="btn btn-wa" data-wa="Hola, quiero cotizar Catálogo digital completo (S/ 390)." href="#contacto">Cotizar</a></div>
+      </article>
+      <article class="card rv" style="--i:4">
         <div class="ico"><i data-lucide="qr-code" aria-hidden="true"></i></div>
         <h3>Menú QR básico</h3>
-        <p>Menú estático de hasta 30 platos con código QR. Los cambios los hago yo.</p>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 platos</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>QR + kit de exhibición (afiche A4 y hablador A6)</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Cambios hechos por mí (dentro de las rondas incluidas)</li>
-        </ul>
-        <div class="foot"><span class="tag">S/ 190</span><a class="btn btn-wa" data-wa="Hola, quiero contratar el Menú QR básico (S/ 190)." href="#contacto">Contratar <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+        <p>Deja que tus clientes consulten la carta desde la mesa.</p>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 platos organizados por categorías</li><li><i data-lucide="check" aria-hidden="true"></i>QR personalizado, afiche A4 y hablador A6 en PDF</li><li><i data-lucide="check" aria-hidden="true"></i>Carta estática. Ajustes a cargo de Alisto dentro de las rondas incluidas</li></ul>
+        <div class="foot"><span class="tag">S/ 190</span><a class="btn btn-wa" data-wa="Hola, quiero cotizar Menú QR básico (S/ 190)." href="#contacto">Cotizar</a></div>
+      </article>
+      <article class="card rv" style="--i:5">
+        <div class="ico"><i data-lucide="globe" aria-hidden="true"></i></div>
+        <h3>Web corporativa personalizada</h3>
+        <p>Presenta tu empresa, servicios y proyectos con páginas organizadas para recibir consultas.</p>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Estructura y número de páginas según el alcance</li><li><i data-lucide="check" aria-hidden="true"></i>Secciones y canales de contacto definidos al cotizar</li><li><i data-lucide="check" aria-hidden="true"></i>Precio y plazo según complejidad. Integraciones y extras se cotizan aparte</li></ul>
+        <div class="foot"><span class="tag">Desde S/ 490</span><a class="btn btn-wa" data-wa="Hola, quiero cotizar Web corporativa personalizada (Desde S/ 490)." href="#contacto">Cotizar</a></div>
       </article>
     </div>
   </div>
@@ -1003,7 +1001,7 @@ footer .cols a:hover{color:var(--dark-text)}
     <div class="center">
       <p class="eyebrow">Proyectos interactivos</p>
       <h2 id="proyectos-title">Pruébalos tú mismo. Así se siente la calidad.</h2>
-      <p class="sub">No son capturas: abre cada demo, haz clic y compruébalo en escritorio y móvil.</p>
+      <p class="sub">Explora las demostraciones comerciales y prueba las vistas interactivas en escritorio y móvil.</p>
     </div>
     <div class="tabs" role="tablist" aria-label="Proyectos" id="tabs"></div>
     <div class="stage" id="project-panel" role="tabpanel">
@@ -1033,10 +1031,10 @@ footer .cols a:hover{color:var(--dark-text)}
     <h2 id="proceso-title">De tu idea a tu página, sin complicarte</h2>
     <p class="sub">Un proceso simple de 4 pasos. Siempre sabes qué sigue.</p>
     <ol class="steps" id="steps">
-      <li class="step rv"><b aria-hidden="true">01</b><h3>Conversamos</h3><p>Me cuentas tu negocio por WhatsApp y recibes una cotización gratis.</p><span class="tag">Día 1</span></li>
-      <li class="step rv" style="--i:1"><b aria-hidden="true">02</b><h3>Diseño y borrador</h3><p>Armo un primer borrador con tus colores, fotos y productos.</p><span class="tag">Días 2–4</span></li>
-      <li class="step rv" style="--i:2"><b aria-hidden="true">03</b><h3>Ajustes contigo</h3><p>Revisamos juntos y corrijo hasta que te guste.</p><span class="tag">Días 4–6</span></li>
-      <li class="step rv" style="--i:3"><b aria-hidden="true">04</b><h3>Entrega y guía</h3><p>Publico tu sitio y te enseño a editarlo tú mismo.</p><span class="tag">Día 7</span></li>
+      <li class="step rv"><b aria-hidden="true">01</b><h3>Conversamos</h3><p>Me cuentas tu negocio por WhatsApp y recibes una cotización gratis.</p><span class="tag">Cotización</span></li>
+      <li class="step rv" style="--i:1"><b aria-hidden="true">02</b><h3>Diseño y borrador</h3><p>Armo un primer borrador con tus colores, fotos y productos.</p><span class="tag">Primer borrador</span></li>
+      <li class="step rv" style="--i:2"><b aria-hidden="true">03</b><h3>Ajustes contigo</h3><p>Revisamos la propuesta en dos rondas de ajustes incluidas.</p><span class="tag">Revisión</span></li>
+      <li class="step rv" style="--i:3"><b aria-hidden="true">04</b><h3>Entrega y guía</h3><p>Publicamos tu sitio tras el pago del saldo y te mostramos cómo gestionarlo según tu paquete.</p><span class="tag">Publicación</span></li>
     </ol>
   </div>
 </section>
@@ -1049,7 +1047,7 @@ footer .cols a:hover{color:var(--dark-text)}
       <p class="sub">En el plan PRO actualizas una hoja simple y tu página se refresca sola. Incluye una guía en PDF con capturas paso a paso.</p>
       <ul class="ck">
         <li><i data-lucide="check" aria-hidden="true"></i>Sin saber programar</li>
-        <li><i data-lucide="check" aria-hidden="true"></i>Dominio y hosting opcionales (cotizados aparte)</li>
+        <li><i data-lucide="check" aria-hidden="true"></i>Hosting Cloudflare incluido para proyectos compatibles</li>
         <li><i data-lucide="check" aria-hidden="true"></i>Soporte por WhatsApp durante el proyecto y la entrega</li>
       </ul>
     </div>
@@ -1066,66 +1064,54 @@ footer .cols a:hover{color:var(--dark-text)}
 
 <section id="precios" class="has-bg-overflow bg-radial grain" aria-labelledby="precios-title">
   <div class="wrap center">
-    <p class="eyebrow">Precios de lanzamiento</p>
+    <p class="eyebrow">Paquetes y precios</p>
     <h2 id="precios-title">Precios claros, sin sorpresas</h2>
-    <p class="sub">Precios de lanzamiento para tus primeros proyectos. Tú decides si quieres dominio propio.</p>
+    <p class="sub">El desarrollo se paga una sola vez. Las funcionalidades adicionales y los servicios externos se cotizan aparte.</p>
     <div class="plans">
-      <div class="plan rv">
+      <div class="plan rv" style="--i:0">
         <h3>Landing básica</h3>
         <div class="price">S/ 190</div>
-        <p>Tarjeta digital de 3 secciones que presenta tu negocio y te lleva a WhatsApp.</p>
-        <hr>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Diseño responsive</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Botón directo a WhatsApp</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Publicación incluida</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>2 rondas de ajustes</li>
-        </ul>
-        <a class="btn btn-wa" data-wa="Hola, quiero contratar la Landing básica (S/ 190)." href="#contacto">Contratar por WhatsApp</a>
+        <p>Presenta tu negocio y convierte visitas en consultas por WhatsApp.</p><hr>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Una página de 3 secciones</li><li><i data-lucide="check" aria-hidden="true"></i>Diseño adaptable y botón de WhatsApp</li><li><i data-lucide="check" aria-hidden="true"></i>Sin catálogo ni panel de edición</li></ul>
+        <a class="btn btn-wa" data-wa="Hola, quiero cotizar Landing básica (S/ 190)." href="#contacto">Cotizar por WhatsApp</a>
       </div>
       <div class="plan featured rv" style="--i:1">
-        <h3>Landing elaborada <span class="tag am">Recomendada</span></h3>
+        <h3>Landing premium</h3>
         <div class="price">S/ 350</div>
-        <p>Diseño premium de hasta 6 secciones, con animaciones suaves y galería para destacar tu negocio.</p>
-        <hr>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Hasta 6 secciones</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Animaciones suaves</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Galería de imágenes o proyectos</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>2 rondas de ajustes</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Guía de edición PDF</li>
-        </ul>
-        <a class="btn btn-wa" data-wa="Hola, quiero contratar la Landing elaborada (S/ 350)." href="#contacto">Contratar por WhatsApp</a>
+        <p>Destaca tu oferta con más espacio para explicar y mostrar tu trabajo.</p><hr>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Una página de hasta 6 secciones</li><li><i data-lucide="check" aria-hidden="true"></i>Galería, animaciones y guía de edición PDF</li><li><i data-lucide="check" aria-hidden="true"></i>Sin carrito ni catálogo autogestionable</li></ul>
+        <a class="btn btn-wa" data-wa="Hola, quiero cotizar Landing premium (S/ 350)." href="#contacto">Cotizar por WhatsApp</a>
       </div>
       <div class="plan rv" style="--i:2">
-        <h3>Menú QR PRO / Catálogo digital</h3>
+        <h3>Catálogo digital PRO</h3>
         <div class="price">S/ 290</div>
-        <p>Hasta 30 productos con fotos, precios, categorías, buscador y carrito que envía el pedido a tu WhatsApp.</p>
-        <hr>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 productos</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Fotografías y precios</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Buscador de productos</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Carrito con pedido a WhatsApp</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Panel autogestionable en Google Sheets</li>
-        </ul>
-        <a class="btn btn-wa" data-wa="Hola, quiero contratar el Menú QR PRO / Catálogo digital (S/ 290)." href="#contacto">Contratar por WhatsApp</a>
+        <p>Muestra tus productos y recibe pedidos ordenados por WhatsApp.</p><hr>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 productos con fotos, categorías y buscador</li><li><i data-lucide="check" aria-hidden="true"></i>Precios y productos editables en Google Sheets</li><li><i data-lucide="check" aria-hidden="true"></i>Carrito para WhatsApp, sin pagos en línea</li></ul>
+        <a class="btn btn-wa" data-wa="Hola, quiero cotizar Catálogo digital PRO (S/ 290)." href="#contacto">Cotizar por WhatsApp</a>
       </div>
       <div class="plan rv" style="--i:3">
+        <h3>Catálogo digital completo</h3>
+        <div class="price">S/ 390</div>
+        <p>Ayuda al cliente a elegir variantes y armar su pedido antes de escribirte.</p><hr>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Incluye las funciones del catálogo PRO</li><li><i data-lucide="check" aria-hidden="true"></i>Fichas con variantes, como tallas o colores, y guía de tallas si aplica</li><li><i data-lucide="check" aria-hidden="true"></i>Carrito con detalle de variantes. Más productos o integraciones se cotizan aparte</li></ul>
+        <a class="btn btn-wa" data-wa="Hola, quiero cotizar Catálogo digital completo (S/ 390)." href="#contacto">Cotizar por WhatsApp</a>
+      </div>
+      <div class="plan rv" style="--i:4">
         <h3>Menú QR básico</h3>
         <div class="price">S/ 190</div>
-        <p>Menú estático de hasta 30 platos con código QR. Los cambios los hago yo.</p>
-        <hr>
-        <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 platos o productos</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Código QR personalizado</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Organizado por categorías</li>
-          <li><i data-lucide="check" aria-hidden="true"></i>Cambios hechos por mí (dentro de las rondas incluidas)</li>
-        </ul>
-        <a class="btn btn-wa" data-wa="Hola, quiero contratar el Menú QR básico (S/ 190)." href="#contacto">Contratar por WhatsApp</a>
+        <p>Deja que tus clientes consulten la carta desde la mesa.</p><hr>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Hasta 30 platos organizados por categorías</li><li><i data-lucide="check" aria-hidden="true"></i>QR personalizado, afiche A4 y hablador A6 en PDF</li><li><i data-lucide="check" aria-hidden="true"></i>Carta estática. Ajustes a cargo de Alisto dentro de las rondas incluidas</li></ul>
+        <a class="btn btn-wa" data-wa="Hola, quiero cotizar Menú QR básico (S/ 190)." href="#contacto">Cotizar por WhatsApp</a>
+      </div>
+      <div class="plan rv" style="--i:5">
+        <h3>Web corporativa personalizada</h3>
+        <div class="price">Desde S/ 490</div>
+        <p>Presenta tu empresa, servicios y proyectos con páginas organizadas para recibir consultas.</p><hr>
+        <ul class="ck"><li><i data-lucide="check" aria-hidden="true"></i>Estructura y número de páginas según el alcance</li><li><i data-lucide="check" aria-hidden="true"></i>Secciones y canales de contacto definidos al cotizar</li><li><i data-lucide="check" aria-hidden="true"></i>Precio y plazo según complejidad. Integraciones y extras se cotizan aparte</li></ul>
+        <a class="btn btn-wa" data-wa="Hola, quiero cotizar Web corporativa personalizada (Desde S/ 490)." href="#contacto">Cotizar por WhatsApp</a>
       </div>
     </div>
-    <p class="domain"><i data-lucide="globe" aria-hidden="true"></i>¿Quieres dominio propio (tunegocio.com)? Te armo un combo según el precio del dominio. Queda a tu nombre.</p>
+    <p class="domain"><i data-lucide="globe" aria-hidden="true"></i>Hosting en Cloudflare incluido sin mensualidades para proyectos compatibles con el plan gratuito. El dominio propio es opcional. Tú pagas la compra y la renovación anual, queda a tu nombre y Alisto lo configura.</p>
   </div>
 </section>
 
@@ -1137,10 +1123,10 @@ footer .cols a:hover{color:var(--dark-text)}
     <div class="vantajas">
       <div class="va"><i data-lucide="layout-template" aria-hidden="true"></i><h4>Diseños adaptados a cada negocio</h4><p>Páginas, catálogos y menús pensados para el rubro y tamaño de tu empresa.</p></div>
       <div class="va"><i data-lucide="message-circle" aria-hidden="true"></i><h4>Atención directa por WhatsApp</h4><p>Hablas directamente con quien diseña tu proyecto, sin intermediarios.</p></div>
-      <div class="va"><i data-lucide="tag" aria-hidden="true"></i><h4>Precios claros</h4><p>Cada servicio tiene un precio fijo visible. Sin "a cotizar" ni sorpresas.</p></div>
-      <div class="va"><i data-lucide="clock" aria-hidden="true"></i><h4>Entrega rápida</h4><p>Tu presencia digital lista en 3 a 7 días, según el servicio.</p></div>
-      <div class="va"><i data-lucide="edit" aria-hidden="true"></i><h4>Posibilidad de actualizar información</h4><p>En el plan PRO editas precios, productos y platos tú mismo desde una hoja simple.</p></div>
-      <div class="va"><i data-lucide="globe" aria-hidden="true"></i><h4>Dominio y hosting opcionales</h4><p>El dominio y el hosting se registran con tus datos y se cotizan por separado.</p></div>
+      <div class="va"><i data-lucide="tag" aria-hidden="true"></i><h4>Precios claros</h4><p>Consulta los precios de los paquetes. La web corporativa se cotiza según el alcance.</p></div>
+      <div class="va"><i data-lucide="clock" aria-hidden="true"></i><h4>Plazo acordado</h4><p>Te confirmamos la fecha de entrega al cotizar.</p></div>
+      <div class="va"><i data-lucide="edit" aria-hidden="true"></i><h4>Posibilidad de actualizar información</h4><p>En los dos planes de catálogo editas precios y productos desde una hoja de Google Sheets.</p></div>
+      <div class="va"><i data-lucide="globe" aria-hidden="true"></i><h4>Hosting incluido</h4><p>Sin mensualidades en Cloudflare para proyectos compatibles. Si eliges dominio propio, lo compras a tu nombre y Alisto lo configura.</p></div>
     </div>
   </div>
 </section>
@@ -1187,20 +1173,40 @@ footer .cols a:hover{color:var(--dark-text)}
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-1" aria-expanded="true" aria-controls="faq-panel-1"><span>¿Cuánto tarda mi página?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
-        <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" data-open="true"><div class="faq-inner"><p>Entre 3 y 7 días, según el tamaño. Te doy una fecha al cotizar.</p></div></div>
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-1" aria-expanded="true" aria-controls="faq-panel-1"><span>¿El pago es único o mensual?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" data-open="true"><div class="faq-inner"><p>El desarrollo se paga una sola vez. Pagas 50 % al iniciar y 50 % antes de publicar. Se incluyen dos rondas de ajustes.</p></div></div>
       </div>
       <div class="faq-item">
-        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2"><span>¿Puedo editar precios y productos yo mismo?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
-        <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" data-open="false" aria-hidden="true"><div class="faq-inner"><p>En los planes PRO, sí: usas una hoja simple y la página se actualiza sola. En los planes básicos, los cambios los hago yo dentro de las rondas incluidas.</p></div></div>
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2"><span>¿Quién paga el dominio?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" data-open="false" aria-hidden="true"><div class="faq-inner"><p>El dominio propio es opcional. El cliente paga la compra y la renovación anual por separado. Se registra a su nombre y Alisto se encarga de configurarlo.</p></div></div>
       </div>
       <div class="faq-item">
-        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3"><span>¿Necesito dominio y hosting?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
-        <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Son opcionales. Si los deseas, el dominio y el hosting se registran con tus datos y se cotizan por separado.</p></div></div>
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3"><span>¿El hosting está incluido?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Sí. El alojamiento en Cloudflare está incluido sin mensualidades para proyectos compatibles con su plan gratuito. Los servicios externos o requisitos fuera del plan se cotizan aparte.</p></div></div>
       </div>
       <div class="faq-item">
-        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4"><span>¿Cómo y cuándo pago?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
-        <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Se trabaja con un 50 % de adelanto para iniciar el proyecto y el 50 % restante antes de su publicación.</p></div></div>
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4"><span>¿Mi página aparecerá en Google?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Google puede indexar tu sitio después de publicarlo. La indexación, los tiempos y la posición dependen de Google.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5"><span>¿Puedo modificar mis productos y precios?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Sí, en Catálogo digital PRO y Catálogo digital completo puedes hacerlo desde Google Sheets. En el Menú QR básico, Alisto realiza los cambios dentro de las rondas incluidas.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-6" aria-expanded="false" aria-controls="faq-panel-6"><span>¿Qué diferencia existe entre una landing y un catálogo?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Una landing reúne tu oferta en una sola página para recibir consultas. Un catálogo organiza productos para explorar y armar pedidos. Una web corporativa distribuye la información de tu empresa en páginas según lo que necesites.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-7" aria-expanded="false" aria-controls="faq-panel-7"><span>¿Puedo solicitar una demostración gratuita?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Sí. Puedes explorar las demos aquí o <a class="faq-contact" data-wa="Hola, quiero solicitar una demostración gratuita." href="#contacto">pedir una demostración por WhatsApp</a>.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-8" aria-expanded="false" aria-controls="faq-panel-8"><span>¿Qué sucede si necesito funcionalidades adicionales?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Cuéntanos qué necesitas. Alisto cotiza por separado las funciones adicionales y los servicios externos. El precio de un proyecto personalizado depende de su complejidad.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><button class="faq-btn" type="button" id="faq-btn-9" aria-expanded="false" aria-controls="faq-panel-9"><span>¿Cuánto tarda mi página?</span><span class="faq-icon" aria-hidden="true"><i data-lucide="plus"></i></span></button></h3>
+        <div class="faq-panel" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9" data-open="false" aria-hidden="true"><div class="faq-inner"><p>Confirmamos el plazo al cotizar, según el alcance del proyecto y los materiales que se necesiten.</p></div></div>
       </div>
     </div>
   </div>
@@ -1213,11 +1219,11 @@ footer .cols a:hover{color:var(--dark-text)}
     <ul class="ck">
       <li><i data-lucide="clock" aria-hidden="true"></i><strong>50 % de adelanto</strong> para iniciar el proyecto. No empiezo a trabajar hasta recibirlo y tener toda la información de tu negocio.</li>
       <li><i data-lucide="clock" aria-hidden="true"></i><strong>50 % restante</strong> antes de la publicación.</li>
-      <li><i data-lucide="globe" aria-hidden="true"></i>Dominio propio y renovaciones se pagan por separado.</li>
-      <li><i data-lucide="plus" aria-hidden="true"></i>Funcionalidades adicionales se cotizan aparte. La entrega incluye un kit de exhibición en PDF (afiche A4 y hablador de mesa A6 con tu código QR).</li>
-      <li><i data-lucide="edit" aria-hidden="true"></i>Máximo 2 rondas de ajustes incluidas. Cada cambio extra cuesta S/ 40.</li>
+      <li><i data-lucide="globe" aria-hidden="true"></i>El dominio propio es opcional. El cliente paga la compra y la renovación anual. El dominio se registra a su nombre y Alisto lo configura.</li>
+      <li><i data-lucide="plus" aria-hidden="true"></i>Las funcionalidades adicionales y los servicios externos se cotizan aparte. El Menú QR básico incluye el kit de exhibición en PDF.</li>
+      <li><i data-lucide="edit" aria-hidden="true"></i>Dos rondas de ajustes incluidas. Los cambios adicionales se cotizan aparte.</li>
     </ul>
-    <p class="note">No se promete hosting, mantenimiento ni soporte ilimitado.</p>
+    <p class="note">El precio de los proyectos personalizados depende de su complejidad. Confirmamos los plazos al cotizar.</p>
   </div>
 </section>
 
@@ -1229,7 +1235,7 @@ footer .cols a:hover{color:var(--dark-text)}
         <h2 id="contacto-title">Cuéntame tu idea. Te respondo hoy.</h2>
         <p class="sub">Cotización gratis y sin compromiso. Tu mensaje llega directo a mi WhatsApp.</p>
         <ul class="ck">
-          <li><i data-lucide="check" aria-hidden="true"></i>Respuesta en menos de 24 horas</li>
+          <li><i data-lucide="check" aria-hidden="true"></i>Atención directa por WhatsApp</li>
           <li><i data-lucide="check" aria-hidden="true"></i>Cotización gratis</li>
           <li><i data-lucide="check" aria-hidden="true"></i>Atención personalizada</li>
         </ul>
@@ -1285,10 +1291,12 @@ footer .cols a:hover{color:var(--dark-text)}
           <label for="f-servicio">Servicio que te interesa</label>
           <select id="f-servicio" required name="servicio" aria-describedby="err-servicio" aria-invalid="false">
             <option value="" disabled selected>Selecciona un servicio</option>
-            <option value="Landing básica · S/ 190">Landing básica · S/ 190</option>
-            <option value="Landing elaborada · S/ 350">Landing elaborada · S/ 350</option>
-            <option value="Menú QR PRO / Catálogo digital · S/ 290">Menú QR PRO / Catálogo digital · S/ 290</option>
-            <option value="Menú QR básico · S/ 190">Menú QR básico · S/ 190</option>
+            <option>Landing básica · S/ 190</option>
+            <option>Landing premium · S/ 350</option>
+            <option>Catálogo digital PRO · S/ 290</option>
+            <option>Catálogo digital completo · S/ 390</option>
+            <option>Menú QR básico · S/ 190</option>
+            <option>Web corporativa personalizada · Desde S/ 490</option>
           </select>
           <p class="err" id="err-servicio" role="alert"></p>
         </div>
@@ -1348,8 +1356,9 @@ footer .cols a:hover{color:var(--dark-text)}
         <div>
           <h5>Contacto</h5>
           <a data-wa="Hola, quiero más información." href="#contacto">WhatsApp</a>
-          <a id="ig" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
-          <a id="tt" href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+          <a id="ig" href="https://www.instagram.com/alisto.dev/" target="_blank" rel="noopener">Instagram</a>
+          <a id="tt" href="https://www.tiktok.com/@alisto.dev" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.facebook.com/share/15Abr6e1PSj/" target="_blank" rel="noopener">Facebook</a>
         </div>
         <div>
           <h5>Información legal</h5>
@@ -1373,6 +1382,16 @@ footer .cols a:hover{color:var(--dark-text)}
 /* ====== CONFIGURA AQUÍ ====== */
 const WA_NUMBER = "51906940777"; // número con código de país (Perú 51), sin + ni espacios
 const PROJECTS = [
+  {id:"florisell", name:"Florisell", title:"Florisell", url:"https://florisell.pages.dev/", demo:true, packageLabel:"Catálogo digital completo · S/ 390",
+   tags:["Demostración comercial","Catálogo digital completo"],
+   problem:"Una florería necesita mostrar sus arreglos y recibir pedidos con los datos de entrega.",
+   solution:"Catálogo navegable por categorías, fichas de arreglos y bolsa de pedidos para WhatsApp.",
+   result:"El cliente puede explorar arreglos y compartir un pedido con cantidad, fecha, destino y dedicatoria."},
+  {id:"metanoia", name:"Metanoia Industrial", title:"Metanoia Industrial", url:"https://metanoia-industrial.pages.dev/", demo:true, packageLabel:"Web corporativa personalizada · Desde S/ 490",
+   tags:["Demostración comercial","Web corporativa personalizada"],
+   problem:"Un proveedor de uniformes necesita mostrar sus líneas y ordenar las solicitudes por volumen.",
+   solution:"Web corporativa con catálogo, detalles de telas y solicitudes de cotización.",
+   result:"El comprador puede comparar prendas y solicitar una cotización con su selección. La integración del catálogo se define al cotizar."},
   {id:"mercado", name:"Catálogo con carrito", title:"Mercado Guacaipuro", url:"https://mercado-guacaipuro.vercel.app", tags:["Catálogo digital","WhatsApp","Editable"],
    chatImg:"img/capturas/mercado-chat.png",
    review:{stars:5,text:"Me gusto cómo quedó el catálogo para mi negocio. Mis clientes ya ordenan directo por WhatsApp y ya no pierdo pedidos.",by:"Anyer M., Mercado Guacaipuro"},
@@ -1386,7 +1405,7 @@ const PROJECTS = [
   {id:"catalogo", name:"Catálogo Completo", title:"Catálogo digital", url:"catalogo%20completo/catalogo-tramo.html", tags:["Catálogo","Carrito","WhatsApp"],
    problem:"Mostrar muchos productos con tallas, colores y precios por chat es lento y confuso.", solution:"Un catálogo completo con guía de tallas, carrito y pedido armado directo por WhatsApp.", result:"El cliente arma su pedido en la página y lo confirma en un clic."}
 ];
-const SOCIAL = {ig:"https://instagram.com/", tt:"https://tiktok.com/"};
+const SOCIAL = {ig:"https://www.instagram.com/alisto.dev/", tt:"https://www.tiktok.com/@alisto.dev"};
 /* ============================ */
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -1640,9 +1659,9 @@ function renderDetail(p){
     (p.review ? '<div class="reseña"><h4>⭐ Reseña del cliente</h4><div class="stars">' + Array(p.review.stars).fill(iconSvg('star')).join('') + '</div><p>"' + p.review.text + '"</p><div class="who"><div><b>' + p.review.by + '</b><small>Cliente verificado</small></div></div></div>' : '') +
     '<h4>El problema</h4><p>' + p.problem + '</p>' +
     '<h4>La solución</h4><p>' + p.solution + '</p>' +
-    '<h4>El resultado</h4><p>' + p.result + '</p>' +
+    (p.demo ? '<h4>Qué puedes probar</h4><p>' : '<h4>El resultado</h4><p>') + p.result + '</p>' +
     '<a class="btn btn-blue" href="' + p.url + '" target="_blank" rel="noopener">' + iconSvg('maximize') + 'Abrir demo en pantalla completa</a>' +
-    '<a class="btn btn-wa" href="' + waLink('Hola, quiero algo similar a: ' + p.title) + '" target="_blank" rel="noopener">' + waIcon() + 'Quiero algo similar</a>';
+    '<a class="btn btn-wa" href="' + waLink('Hola, quiero algo similar a: ' + p.title + (p.packageLabel ? '. Me interesa ' + p.packageLabel + '.' : '')) + '" target="_blank" rel="noopener">' + waIcon() + 'Quiero algo similar</a>';
 }
 function loadProject(p){
   demo.onload = null;
